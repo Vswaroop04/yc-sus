@@ -1,48 +1,48 @@
 {
   "1": {
     "name": "Teja Kilari",
-    "role": "",
+    "role": "Founder, Chief Tinkerer",
     "avatar": "",
     "links": {
-      "linkedin": "",
-      "github": "",
-      "x": "",
+      "linkedin": "https://www.linkedin.com/in/ksdme",
+      "github": "https://github.com/ksdme",
+      "x": "https://x.com/ksdme",
       "website": "",
       "email": ""
     }
   },
   "2": {
     "name": "Jay Kandepu",
-    "role": "",
+    "role": "Founder, PlaidNox",
     "avatar": "",
     "links": {
       "linkedin": "",
-      "github": "",
-      "x": "",
-      "website": "",
+      "github": "https://github.com/c0oki3s",
+      "x": "https://x.com/c0kies3",
+      "website": "https://plaidnox.com",
       "email": ""
     }
   },
   "3": {
     "name": "Vishnu",
-    "role": "Software Engineer",
+    "role": "Founder, Screenr.co",
     "avatar": "",
     "links": {
       "linkedin": "https://www.linkedin.com/in/vswaroop04/",
       "github": "https://github.com/Vswaroop04",
       "x": "https://x.com/vswaroop04",
-      "website": "",
+      "website": "https://screenr.co",
       "email": ""
     }
   },
   "4": {
     "name": "Rajdeep Sharma",
-    "role": "",
+    "role": "Vice President, Mechademy",
     "avatar": "",
     "links": {
-      "linkedin": "",
-      "github": "",
-      "x": "",
+      "linkedin": "https://www.linkedin.com/in/rajdeepsharma17/",
+      "github": "https://github.com/rajdeepsharma17",
+      "x": "https://x.com/__Rajdeep",
       "website": "",
       "email": ""
     }
