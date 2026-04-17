@@ -1,0 +1,50 @@
+{
+  "1": {
+    "name": "Teja Kilari",
+    "role": "",
+    "avatar": "",
+    "links": {
+      "linkedin": "",
+      "github": "",
+      "x": "",
+      "website": "",
+      "email": ""
+    }
+  },
+  "2": {
+    "name": "Jay Kandepu",
+    "role": "",
+    "avatar": "",
+    "links": {
+      "linkedin": "",
+      "github": "",
+      "x": "",
+      "website": "",
+      "email": ""
+    }
+  },
+  "3": {
+    "name": "Vishnu",
+    "role": "Software Engineer",
+    "avatar": "",
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/vswaroop04/",
+      "github": "https://github.com/Vswaroop04",
+      "x": "https://x.com/vswaroop04",
+      "website": "",
+      "email": ""
+    }
+  },
+  "4": {
+    "name": "Rajdeep Sharma",
+    "role": "",
+    "avatar": "",
+    "links": {
+      "linkedin": "",
+      "github": "",
+      "x": "",
+      "website": "",
+      "email": ""
+    }
+  }
+}
