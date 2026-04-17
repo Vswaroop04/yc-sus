@@ -4,7 +4,7 @@
   align-items: center;
   justify-content: center;
   padding: 24px 16px;
-  background: linear-gradient(135deg, #0f0f0f 0%, #1a1a2e 50%, #16213e 100%);
+  background: #000;
 }
 
 .card {
@@ -20,12 +20,12 @@
   width: 96px;
   height: 96px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  background: #fff;
   display: flex;
   align-items: center;
   justify-content: center;
   margin-bottom: 8px;
-  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.2);
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.12);
 }
 
 .avatarImg {
@@ -38,7 +38,7 @@
 .initials {
   font-size: 2rem;
   font-weight: 700;
-  color: #fff;
+  color: #000;
   letter-spacing: 0.05em;
 }
 
@@ -53,7 +53,7 @@
 
 .role {
   font-size: 1rem;
-  color: #94a3b8;
+  color: #888;
   margin: 0 0 16px;
   text-align: center;
 }
@@ -73,16 +73,16 @@
   padding: 16px 20px;
   border-radius: 14px;
   text-decoration: none;
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #111;
+  border: 1px solid #222;
   transition: background 0.2s, transform 0.15s, border-color 0.2s;
   -webkit-tap-highlight-color: transparent;
 }
 
 .link:hover,
 .link:active {
-  background: rgba(255, 255, 255, 0.1);
-  border-color: rgba(255, 255, 255, 0.18);
+  background: #1a1a1a;
+  border-color: #444;
   transform: translateY(-1px);
 }
 
@@ -96,28 +96,29 @@
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  color: #fff;
+  color: #000;
+  background: #fff;
 }
 
-.linkedin .linkIcon { background: #0077b5; }
-.github .linkIcon   { background: #333; }
-.x .linkIcon        { background: #000; font-size: 1rem; }
-.website .linkIcon  { background: #6366f1; font-size: 1.1rem; }
-.email .linkIcon    { background: #ef4444; font-size: 1rem; }
+.linkedin .linkIcon { background: #fff; }
+.github .linkIcon   { background: #fff; }
+.x .linkIcon        { background: #fff; font-size: 1rem; }
+.website .linkIcon  { background: #fff; font-size: 1.1rem; }
+.email .linkIcon    { background: #fff; font-size: 1rem; }
 
 .linkLabel {
   flex: 1;
   font-size: 1rem;
   font-weight: 600;
-  color: #e2e8f0;
+  color: #fff;
 }
 
 .arrow {
-  color: #64748b;
+  color: #555;
   font-size: 1rem;
   transition: color 0.2s;
 }
 
 .link:hover .arrow {
-  color: #94a3b8;
+  color: #aaa;
 }
